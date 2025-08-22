@@ -1,0 +1,21 @@
+.sidebar {
+  margin: 0 auto;
+  width: 62.5%;
+  border: 1px solid rgba(170, 170, 170, 1);
+  border-radius: 8px;
+}
+
+.sidebar p {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.sidebar .sidebar-container {
+  padding: 16px;
+}
+
+@media screen and (max-width: 1024px) {
+  .sidebar {
+    width: 90%;
+  }
+}

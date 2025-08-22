@@ -1,0 +1,25 @@
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+.user-info svg {
+  margin-right: 10px;
+}
+
+.user-info p {
+  font-family: "Source Sans Pro", sans-serif;
+}
+
+.user-info .user-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #5cb85c;
+  text-decoration: none;
+}
+
+.user-info .date {
+  font-size: 12.8px;
+  font-weight: 400;
+  color: #aaaaaa;
+}

@@ -1,0 +1,25 @@
+.sign-up {
+  padding: 24px 10px 24px 10px;
+  margin-top: 98.5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign-up h2 {
+  font-family: "Titillium Web", sans-serif;
+  color: #333333;
+  font-weight: 700;
+  font-size: 46px;
+}
+
+.checkbox input {
+  margin-top: 16px;
+  margin-right: 10px;
+}
+
+.checkbox {
+  color: #333333;
+  margin-right: 100px;
+}

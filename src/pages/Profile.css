@@ -1,0 +1,41 @@
+.profile {
+  padding: 24px 10px 24px 10px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-banner {
+  height: 348px;
+  background-color: #333333;
+  text-align: center;
+}
+
+.profile-banner img {
+  margin-top: 58px;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+}
+
+.profile h2 {
+  font-family: "Titillium Web", sans-serif;
+  color: #333333;
+  font-weight: 700;
+  font-size: 46px;
+}
+
+.profile textarea {
+  box-sizing: border-box;
+  height: 100px;
+  margin-top: 16px;
+  width: 480px;
+  border: 1px solid #aaaaaa;
+  border-radius: 8px;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 16px;
+  color: #333333;
+  padding: 16px 0px 0px 16px;
+}

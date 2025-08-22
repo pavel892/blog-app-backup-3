@@ -1,0 +1,40 @@
+.post {
+  margin: 0 auto;
+  margin-top: 16px;
+  width: 62.5%;
+  border: 1px solid rgba(170, 170, 170, 1);
+  border-radius: 8px;
+}
+
+.post .post-container {
+  padding: 16px 20px 16px 20px;
+}
+
+.post-title {
+  font-weight: 600;
+  font-size: 32px;
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #333333;
+}
+
+.post-text {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #aaaaaa;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.user-info-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media screen and (max-width: 1024px) {
+  .post {
+    width: 90%;
+  }
+}
